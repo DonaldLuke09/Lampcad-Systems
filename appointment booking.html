@@ -1,0 +1,96 @@
+<a href="index.html">Home</a>
+<!-- Book Appointment Section -->
+<section id="appointment">
+
+    <div class="appointment-container">
+
+        <h2>Book an Appointment</h2>
+
+        <p>
+            Fill out the form below and our team will contact you to confirm your appointment.
+        </p>
+
+        <form action="#" method="post">
+
+            <div class="input-group">
+                <label for="fullname">Full Name *</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="input-group">
+                <label for="company">Company Name</label>
+                <input type="text" id="company" name="company" placeholder="Company/Organization">
+            </div>
+
+            <div class="input-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" placeholder="example@email.com" required>
+            </div>
+
+            <div class="input-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" placeholder="+234..." required>
+            </div>
+
+            <div class="input-group">
+                <label for="address">Residential/Office Address *</label>
+                <textarea id="address" name="address" rows="3" placeholder="Enter your address" required></textarea>
+            </div>
+
+            <div class="input-group">
+                <label for="service">Service Required *</label>
+                <select id="service" name="service" required>
+
+                    <option value="">Select a Service</option>
+
+                    <option>Electrical Installation</option>
+
+                    <option>Electrical Maintenance</option>
+
+                    <option>Engineering Consultancy</option>
+
+                    <option>Engineering Procurement</option>
+
+                    <option>Engineering Contract</option>
+
+                    <option>Solar Installation</option>
+
+                    <option>Industrial Automation</option>
+
+                    <option>Other</option>
+
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="date">Preferred Appointment Date *</label>
+                <input type="date" id="date" name="date" required>
+            </div>
+
+            <div class="input-group">
+                <label for="time">Preferred Time *</label>
+                <input type="time" id="time" name="time" required>
+            </div>
+
+            <div class="input-group">
+                <label for="message">Project Description</label>
+                <textarea id="message" name="message" rows="6"
+                placeholder="Briefly describe your project or engineering needs..."></textarea>
+            </div>
+
+            <div class="input-group">
+                <label>
+                    <input type="checkbox" required>
+                    I agree that LAMPCAD Engineering Systems Ltd may contact me regarding this appointment.
+                </label>
+            </div>
+
+            <button type="submit" class="appointment-btn">
+                Book Appointment
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
